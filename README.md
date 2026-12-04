@@ -1,5 +1,8 @@
 <a id="readme-top"></a>
 
+> [!IMPORTANT]
+> **Moved.** Scope Drift Trimmer now lives in [`tools/scope-drift-trimmer/`](https://github.com/ai-automation-tools/nhi-toolkit/tree/main/tools/scope-drift-trimmer) of the [NHI Toolkit](https://github.com/ai-automation-tools/nhi-toolkit), with its full history. This repo is archived: open issues and pull requests there.
+
 <h1 align="center">✂️ Scope Drift Trimmer</h1>
 
 <p align="center">
